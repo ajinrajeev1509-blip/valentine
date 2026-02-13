@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Create Your Valentine's Surprise</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Create Your Valentine's Surprise 💕</h1>
+            <p class="subtitle">Upload a photo or video and add some questions for your special someone!</p>
+        </header>
+
+        <form id="uploadForm" class="upload-form">
+            <!-- Media Upload -->
+            <div class="form-section">
+                <label class="section-label">📸 Upload Your Photo or Video</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="mediaInput" name="media" accept="image/*,video/*" required>
+                    <div class="file-upload-area" id="fileUploadArea">
+                        <div class="upload-icon">💝</div>
+                        <p>Click to upload or drag and drop</p>
+                        <span class="file-types">Supports: Images & Videos</span>
+                    </div>
+                    <div class="preview-container" id="previewContainer" style="display: none;">
+                        <img id="imagePreview" style="display: none;">
+                        <video id="videoPreview" controls style="display: none;"></video>
+                        <button type="button" class="remove-file" id="removeFile">✕</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Names -->
+            <div class="form-section">
+                <div class="name-fields">
+                    <div class="input-group">
+                        <label class="input-label">Your Name</label>
+                        <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Their Name</label>
+                        <input type="text" id="recipientName" name="recipientName" placeholder="Enter their name" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Questions -->
+            <div class="form-section">
+                <label class="section-label">❓ Add Questions (1-5)</label>
+                <div id="questionsContainer" class="questions-container">
+                    <div class="question-row">
+                        <input type="text" class="question-input" placeholder="e.g., What do you love most about us?">
+                        <button type="button" class="remove-question" style="display: none;">✕</button>
+                    </div>
+                </div>
+                <button type="button" id="addQuestion" class="add-question-btn">+ Add Another Question</button>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-text">✨ Generate Magic Link ✨</span>
+                <span class="btn-loading" style="display: none;">Creating...</span>
+            </button>
+        </form>
+
+        <!-- Result -->
+        <div id="resultSection" class="result-section" style="display: none;">
+            <div class="result-card">
+                <h2>🎉 Your Valentine's Surprise is Ready!</h2>
+                <p>Share this link with your special someone:</p>
+                <div class="link-container">
+                    <input type="text" id="shareableLink" readonly>
+                    <button type="button" id="copyLink" class="copy-btn">📋 Copy</button>
+                </div>
+                <p class="hint">Send them this link and watch their reaction! 💕</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/upload.js"></script>
+</body>
+</html>

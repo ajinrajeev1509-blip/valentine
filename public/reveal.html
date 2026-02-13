@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 You Have a Valentine's Surprise!</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading State -->
+    <div class="loading-container" style="display: none;">
+        <div class="spinner"></div>
+        <p class="loading-text">Loading your surprise... 💕</p>
+    </div>
+
+    <!-- Error State -->
+    <div class="error-container" style="display: none;">
+        <div class="error-icon">💔</div>
+        <h2 class="error-title">Oops!</h2>
+        <p class="error-message">Something went wrong.</p>
+    </div>
+
+    <!-- Intro Section -->
+    <div class="reveal-container">
+        <section class="intro-section" style="display: none;">
+            <div class="intro-hearts">💕💖💗</div>
+            <h1 class="intro-title" id="introTitle">Hey there! 💕</h1>
+            <p class="intro-subtitle">You have a special Valentine's message!</p>
+            
+            <div class="from-section">
+                <p class="from-label">From</p>
+                <p class="from-name" id="fromName">Someone Special</p>
+            </div>
+
+            <button class="start-btn" id="startBtn">Open Surprise 🎁</button>
+        </section>
+
+        <!-- Questions Section -->
+        <section class="questions-section">
+            <div class="question-card">
+                <p class="question-number">Question 1</p>
+                <h2 class="question-text">Loading question...</h2>
+                <div class="answer-buttons">
+                    <button class="answer-btn">Next 💕</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reveal Section -->
+        <section class="reveal-section">
+            <h1 class="reveal-title">💕 Happy Valentine's Day! 💕</h1>
+            <div class="media-container">
+                <!-- Media will be loaded here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="js/reveal.js"></script>
+</body>
+</html>
